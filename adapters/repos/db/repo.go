@@ -345,7 +345,7 @@ func (db *DB) GetIndex(className schema.ClassName) *Index {
 
 		index, exists = db.indices[indexID(className)]
 		if !exists {
-			return fmt.Errorf("index for class %v not found locally", index)
+			return fmt.Errorf("index for class %v not found locally", className)
 		}
 		return nil
 	}, utils.NewBackoff())

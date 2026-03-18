@@ -399,7 +399,7 @@ func (v *awsClient) createRequestBody(prompt string, params awsparams.Params, cf
 			MaxGenLen:   params.MaxTokens,
 		}, nil
 	}
-	return nil, fmt.Errorf("unspported model: %s", model)
+	return nil, fmt.Errorf("unsupported model: %s", model)
 }
 
 func (v *awsClient) parseBedrockResponse(bodyBytes []byte,
