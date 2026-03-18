@@ -67,7 +67,8 @@ func (t *Traverser) validateCrossClassDistanceCompatibility(targetVectors []stri
 		}
 
 		if len(vectorConfig) == 0 {
-			err = fmt.Errorf("empty vectorConfig fot %v, %v", class, targetVectors)
+			err = fmt.Errorf("empty vectorConfig for %v, %v", class, targetVectors)
+			return distType, err
 		}
 
 		distancerTypes[vectorConfig[0].DistanceName()] = struct{}{}
